@@ -1,0 +1,27 @@
+{
+  "name": "bgov-playwright-e2e-bdd-ddt",
+  "version": "1.0.0",
+  "description": "Open-source project maintained by Microsoft. It is an automation solution geared for end-to-end (E2E) testing.",
+  "main": "index.js",
+  "scripts": {
+    "bdd": "npx bddgen && npx playwright test",
+    "bdd-headed": "npx bddgen && npx playwright test globalSearch --headed"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bcbhalili/bgov-playwright-e2e-bdd-ddt.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bcbhalili/bgov-playwright-e2e-bdd-ddt/issues"
+  },
+  "homepage": "https://github.com/bcbhalili/bgov-playwright-e2e-bdd-ddt#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  },
+  "dependencies": {
+    "playwright-bdd": "^10.0.0"
+  }
+}
